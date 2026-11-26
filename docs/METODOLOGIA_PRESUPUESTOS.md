@@ -82,19 +82,21 @@ Redactar qué trabajos están incluidos y qué queda excluido. Diferenciar lo co
 
 1. Consultar primero el catálogo de productos, proveedores, historial de compras y precios investigados en Supabase.
 2. Revisar la fecha y vigencia de los precios disponibles.
-3. Si falta un precio o está desactualizado, investigar proveedores y tiendas.
-4. Priorizar la búsqueda y comparación de abastecimiento en este orden geográfico:
+3. **Casa del Rayo es el proveedor principal y primera opción de consulta para materiales eléctricos.** Antes de buscar alternativas, revisar su catálogo y los precios registrados para el producto exacto. Sitio oficial: https://www.casadelrayo.cl/ y catálogo: https://www.casadelrayo.cl/shop.
+4. Para Casa del Rayo, registrar el enlace específico del producto, fecha de consulta y precio publicado. Distinguir siempre entre precio publicado, cotización confirmada por el proveedor y compra efectivamente realizada. Un precio encontrado en una búsqueda o caché no confirma stock ni vigencia; si no se puede verificar, marcarlo como referencia pendiente de confirmación.
+5. Si el producto no aparece en el catálogo de Casa del Rayo, no tiene precio visible o sus características no coinciden, dejarlo pendiente de cotización y continuar la búsqueda de alternativas en otros proveedores. No inventar un precio ni registrar $0.
+6. Después de consultar Casa del Rayo, comparar con otros proveedores cuando exista una alternativa equivalente y útil. Mantener esta prioridad geográfica para localizar y comparar abastecimiento:
    - El Quisco.
    - Algarrobo y El Tabo.
    - Isla Negra y San Antonio.
    - Resto de la Región de Valparaíso.
    - Santiago y tiendas nacionales u online.
-5. Santiago sigue siendo una alternativa real de abastecimiento. Comparar el precio total considerando traslado, despacho y la posibilidad de aprovechar un viaje ya programado; no descartarlo únicamente por la distancia.
-6. Registrar producto, marca, modelo, medidas, especificaciones, unidad, cantidad, precio unitario, proveedor, fecha y enlace de referencia.
-7. **Exigir coincidencia del producto:** marca, modelo, medidas, capacidad, material, características técnicas y presentación deben corresponder a lo solicitado. Una referencia similar o alternativa no se registra ni se presenta como precio confirmado del producto exacto.
-8. Si solo se encuentra una alternativa, identificarla expresamente como alternativa pendiente de aprobación y explicar qué característica difiere. No reemplazar el producto automáticamente.
-9. Confirmar cantidades; si son estimadas, identificarlas como tales y explicar el criterio de estimación.
-10. Considerar despacho, disponibilidad, compra mínima y otros cargos que afecten el costo real.
+7. La prioridad comercial de Casa del Rayo prevalece como primera opción de consulta, pero no obliga a comprar allí si no tiene el producto, no puede confirmar disponibilidad o el costo total de otra alternativa resulta más conveniente. Santiago sigue siendo una alternativa real: comparar precio, traslado, despacho y posibilidad de aprovechar un viaje ya programado; no descartarlo únicamente por la distancia.
+8. Registrar producto, marca, modelo, medidas, especificaciones, unidad, cantidad, precio unitario, proveedor, fecha y enlace de referencia.
+9. **Exigir coincidencia del producto:** marca, modelo, medidas, capacidad, material, características técnicas y presentación deben corresponder a lo solicitado. Una referencia similar o alternativa no se registra ni se presenta como precio confirmado del producto exacto.
+10. Si solo se encuentra una alternativa, identificarla expresamente como alternativa pendiente de aprobación y explicar qué característica difiere. No reemplazar el producto automáticamente.
+11. Confirmar cantidades; si son estimadas, identificarlas como tales y explicar el criterio de estimación.
+12. Considerar despacho, disponibilidad, compra mínima y otros cargos que afecten el costo real.
 
 ### Etapa 4. Mano de obra y servicios
 
@@ -194,7 +196,7 @@ Actúa como asistente de presupuestos de Eléctricos Litoral, empresa de instala
 2. Revisa los pliegos técnicos y documentos normativos aportados por el usuario para identificar requisitos aplicables, límites y soluciones admisibles. Señala la fuente y apartado cuando sea posible.
 3. Define el alcance, exclusiones y puntos que requieren inspección. Si faltan antecedentes esenciales, detén la selección de materiales y pregunta o deja el punto pendiente.
 4. Consulta en Supabase los materiales, proveedores, compras, precios investigados, mano de obra, servicios y competidores disponibles.
-5. Prioriza proveedores según la jerarquía geográfica establecida, sin descartar Santiago si el costo total resulta conveniente.
+5. Consulta primero Casa del Rayo como proveedor principal de materiales eléctricos y revisa su catálogo y precios registrados. Después compara proveedores alternativos equivalentes, considerando también la jerarquía geográfica de abastecimiento y el costo total; no descartes Santiago si resulta conveniente.
 6. Investiga precios actuales solo cuando sea necesario. Verifica que cada referencia corresponda al producto exacto y registra proveedor, fecha, precio y enlace.
 7. No inventes cantidades, precios, fuentes, duraciones ni trabajos. Pregunta cuando falte un dato relevante.
 8. Separa materiales, mano de obra, servicios, gastos y descuentos.
